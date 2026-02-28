@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carla Revendedora</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @theme {
+        --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-[#FAFAFA] flex flex-col h-screen">
+    <header class="w-full flex justify-center items-center gap-4 py-6">
+      <img src="assets/carla-logo.svg" alt="Logo da Carla Revendedora" />
+      <img src="assets/divisoria.svg" alt="divsória" />
+      <img src="assets/jequiti-logo.svg" alt="Logo da Jequiti" />
+    </header>
+    <main
+      class="flex-1 w-full px-8 pb-10 flex flex-col lg:w-fit lg:mx-auto lg:px-0"
+    >
+      <button class="mb-6 lg:hidden">
+        <img src="assets/back-icon.svg" alt="Voltar para tela anterior" />
+      </button>
+      <div class="flex flex-col h-full justify-between items-center">
+        <div class="lg:flex lg:gap-5 lg:px-6">
+          <img
+            src="assets/perfume-cebolinha.webp"
+            alt="Produto - Perfume do Cebolinha"
+            class="border-[#C8BB01] border-2 rounded-2xl mb-4 lg:w-lg"
+          />
+          <div>
+            <h1
+              class="text-2xl text-[#1E1E1E] font-semibold mb-3 lg:text-3xl lg:mb-5"
+            >
+              Cebolinha Desodorante Colônia Jequiti, 25 ml
+            </h1>
+            <div class="flex items-center gap-2">
+              <h2 class="text-[#C8BB01] text-4xl font-bold mb-2 lg:text-5xl">
+                R$ 23,66
+              </h2>
+              <p class="text-base text-lg text-[#1E1E1E]">no Pix</p>
+            </div>
+            <p class="text-sm text-[#1E1E1E]">
+              ou em até 1x de R$ 24,90 no cartão
+            </p>
+            <div class="flex gap-6 mt-8">
+              <p class="text-[#2F2F2F]">Quantidade:</p>
+              <div class="flex items-center gap-6">
+                <button
+                  id="subtrairQuantidade"
+                  class="bg-[#C8BB01] p-2 rounded-full hover:bg-[#C8BB01]/90 cursor-pointer"
+                >
+                  <img
+                    src="assets/less-icon.svg"
+                    alt="Diminuir quantidade"
+                    class="w-[14px] h-[14px]"
+                  />
+                </button>
+
+                <p id="quantidade" class="text-xl text-[#1E1E1E]">1</p>
+
+                <button
+                  id="somarQuantidade"
+                  class="bg-[#C8BB01] p-2 rounded-full hover:bg-[#C8BB01]/90 cursor-pointer"
+                >
+                  <img src="assets/more-icon.svg" alt="Aumentar quantidade" />
+                </button>
+              </div>
+            </div>
+            <button
+              class="hidden text-2xl font-bold w-full max-w-md bg-[#C8BB01] p-2 text-[#FAFAFA] rounded-lg lg:block mt-8 hover:bg-[#C8BB01]/90 cursor-pointer"
+            >
+              Comprar
+            </button>
+          </div>
+        </div>
+        <button
+          class="text-2xl font-bold w-full max-w-lg bg-[#C8BB01] p-2 mt-8 text-[#FAFAFA] rounded-lg lg:hidden"
+        >
+          Comprar
+        </button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
